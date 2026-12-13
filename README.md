@@ -13,9 +13,9 @@ Administrateur réseau **WAN/LAN & automatisation** chez **FM Logistic** : suppo
 
 J'aime construire les outils dont j'ai besoin au quotidien : shells réseau, scanners, pipelines de déploiement. Le reste du temps : CTF et homelab.
 
-- 🔐 **CTF** : TryHackMe · Root-Me · pwn, forensics, crypto, réseau
-- 🌐 **Portfolio** : [id00l.eu](https://id00l.eu)
-- 📍 Grand Est, France
+- **CTF** : TryHackMe · Root-Me · pwn, forensics, crypto, réseau
+- **Portfolio** : [id00l.eu](https://id00l.eu)
+- Grand Est, France
 
 ---
 
@@ -55,7 +55,7 @@ J'aime construire les outils dont j'ai besoin au quotidien : shells réseau, sca
 
 ---
 
-## 🔐 Cybersécurité & CTF
+## Cybersécurité & CTF
 
 | Catégorie | Compétences |
 |---|---|
@@ -70,7 +70,7 @@ J'aime construire les outils dont j'ai besoin au quotidien : shells réseau, sca
 
 ---
 
-## 📡 Réseau & Infrastructure
+## Réseau & Infrastructure
 
 | Domaine | Technos & Protocoles |
 |---|---|
@@ -82,7 +82,7 @@ J'aime construire les outils dont j'ai besoin au quotidien : shells réseau, sca
 
 ---
 
-## 🧪 Projets
+## Projets
 
 <table>
 <tr>
@@ -137,13 +137,13 @@ Configuration RouterOS : bridge VLAN-aware, trois réseaux isolés, DHCP par VLA
 
 ---
 
-## 📊 Activité
+## Activité
 
 ![Streak](https://streak-stats.demolab.com?user=LOIC-only-one&theme=transparent&hide_border=true&ring=c8522a&fire=c8522a&currStreakLabel=c8522a&sideLabels=888888&dates=888888)
 
 ---
 
-## 🔗 Me retrouver
+## Me retrouver
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-id00l.eu-c8522a?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://id00l.eu)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Loïc_Maurer-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lo%C3%AFc-maurer-874135261)
